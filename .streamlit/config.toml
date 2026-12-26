@@ -1,0 +1,36 @@
+[browser]
+gatherUsageStats = false
+
+[server]
+enableStaticServing = true
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+base = "light"
+font = "Atkinson Hyperlegible, sans-serif"
+headingFont = "Atkinson Hyperlegible, sans-serif"
+primaryColor = "#1F5FA8"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#EEF3F8"
+textColor = "#16304A"
+borderColor = "#C3D0DD"
+baseRadius = "8px"
+
+[theme.sidebar]
+backgroundColor = "#16304A"
+secondaryBackgroundColor = "#23435F"
+textColor = "#F2F6FA"
+primaryColor = "#FFE066"
+borderColor = "#4A6780"
+
+[[theme.fontFaces]]
+family = "Atkinson Hyperlegible"
+url = "app/static/atkinson-hyperlegible-latin-400-normal.woff2"
+weight = 400
+
+[[theme.fontFaces]]
+family = "Atkinson Hyperlegible"
+url = "app/static/atkinson-hyperlegible-latin-700-normal.woff2"
+weight = 700
